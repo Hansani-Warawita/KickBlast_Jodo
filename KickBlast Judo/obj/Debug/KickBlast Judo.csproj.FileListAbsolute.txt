@@ -1,0 +1,16 @@
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\bin\Debug\KickBlast Judo.exe.config
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\bin\Debug\KickBlast Judo.exe
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\bin\Debug\KickBlast Judo.pdb
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast Judo.csprojResolveAssemblyReference.cache
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast_Judo.FrmWelcome.resources
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast_Judo.Properties.Resources.resources
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast Judo.csproj.GenerateResource.Cache
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast Judo.exe
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast Judo.pdb
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast_Judo.frmLogin.resources
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast_Judo.frmMenu.resources
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast_Judo.frmAthleteRegistration.resources
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast_Judo.frmCompetitionRegistration.resources
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast_Judo.frmAthleteCompetitionAssignment.resources
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast_Judo.frmPyamentCalculation.resources
+C:\Users\Hansani\OneDrive - esoft.lk\HND\Programming\Assignment\KickBlast\KickBlast Judo\KickBlast Judo\obj\Debug\KickBlast_Judo.frmPaymentSummery.resources
